@@ -1,18 +1,25 @@
-<h1 align="center">Hi, I'm AKSHAT SHAW</h1>
-<h3 align="center">AI / ML Engineer · IIT Roorkee</h3>
+# Akshat Shaw
 
+AI engineer at [APTA AI](aptaai.com), working on agents, LLMs, video-generation.
 
----
+## Now
 
-- Portfolio / blog: **[akshaw.me](https://akshaw.me)**
-- Final-year B.Tech @ **IIT Roorkee** (graduating May 2026).
-- Interested in **LLMs, Agentic systems, RAG, MLOps**, and applied Deep Learning.
-- Reach me at **akshat\_s1@mt.iitr.ac.in**
+**[APTA AI](aptaai.com)** – AI Engineer
 
-### Currently — Data Science Intern @ [GoKwik](https://gokwik.co)
+## Before
 
-Building multi-agent systems, agent observability, and LLM-powered internal tooling for the AI Labs stack.
-### Previously
+**GoKwik** – Data Science Intern
+Built multi-agent systems, agent observability and internal LLM tooling.
 
-- **Boringworkflows (AI Intern)** — MCP-enabled legal assistant on Google ADK with WhatsApp/Slack/Teams/SMS integration; Agentic RAG NL→SQL system over PostgreSQL/Redshift with MCP server for Claude / Copilot.
-- **Self project** — Implemented **GPT-2 & LLaMA from scratch** in PyTorch (Multi-Head Attention, positional encoding, tokenizer, MLOps-based training pipeline).
+**Boringworkflows** – AI Intern
+Built an MCP-enabled legal assistant on Google ADK, reachable over WhatsApp, Slack, Teams and SMS. Also built an agentic RAG system that turns natural language into SQL over PostgreSQL and Redshift, served through MCP.
+
+## Built
+
+GPT-2 and LLaMA from scratch in PyTorch, including attention, tokenizer and the training pipeline.
+
+## Contact
+
+- [akshaw.site](https://akshaw.site)
+- akshat_s1@mt.iitr.ac.in
+- akshatshaw.ai@gmail.com
