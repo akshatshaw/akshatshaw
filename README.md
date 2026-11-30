@@ -1,10 +1,10 @@
 # Akshat Shaw
 
-AI engineer at [APTA AI](aptaai.com), working on agents, LLMs, video-generation.
+AI engineer at [APTA AI](https://aptaai.com), working on agents, LLMs, video-generation.
 
 ## Now
 
-**[APTA AI](aptaai.com)** – AI Engineer
+**[APTA AI](https://aptaai.com)** – AI Engineer
 
 ## Before
 
